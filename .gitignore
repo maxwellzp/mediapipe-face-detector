@@ -1,0 +1,6 @@
+# Python virtual environment
+.venv/
+
+# BlazeFace (short-range) model
+model/
+
